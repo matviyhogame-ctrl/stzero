@@ -1,0 +1,170 @@
+[
+  {
+    "id": "hands_01",
+    "name": "Tactical Black",
+    "slot": "FirstPersonArms",
+    "rarity": "Legendary",
+    "visualBrief": "Original Tactical Black glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_02",
+    "name": "Phantom White",
+    "slot": "FirstPersonArms",
+    "rarity": "Rare",
+    "visualBrief": "Original Phantom White glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_03",
+    "name": "Bloodline",
+    "slot": "FirstPersonArms",
+    "rarity": "Rare",
+    "visualBrief": "Original Bloodline glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_04",
+    "name": "Arctic Ops",
+    "slot": "FirstPersonArms",
+    "rarity": "Epic",
+    "visualBrief": "Original Arctic Ops glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_05",
+    "name": "Desert Wolf",
+    "slot": "FirstPersonArms",
+    "rarity": "Rare",
+    "visualBrief": "Original Desert Wolf glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_06",
+    "name": "Neon Circuit",
+    "slot": "FirstPersonArms",
+    "rarity": "Legendary",
+    "visualBrief": "Original Neon Circuit glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_07",
+    "name": "Toxic Shift",
+    "slot": "FirstPersonArms",
+    "rarity": "Epic",
+    "visualBrief": "Original Toxic Shift glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_08",
+    "name": "Carbon Fiber",
+    "slot": "FirstPersonArms",
+    "rarity": "Rare",
+    "visualBrief": "Original Carbon Fiber glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_09",
+    "name": "Royal Guard",
+    "slot": "FirstPersonArms",
+    "rarity": "Rare",
+    "visualBrief": "Original Royal Guard glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_10",
+    "name": "Violet Pulse",
+    "slot": "FirstPersonArms",
+    "rarity": "Epic",
+    "visualBrief": "Original Violet Pulse glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_11",
+    "name": "Urban Camo",
+    "slot": "FirstPersonArms",
+    "rarity": "Legendary",
+    "visualBrief": "Original Urban Camo glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_12",
+    "name": "Jungle Recon",
+    "slot": "FirstPersonArms",
+    "rarity": "Rare",
+    "visualBrief": "Original Jungle Recon glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_13",
+    "name": "Crimson Ronin",
+    "slot": "FirstPersonArms",
+    "rarity": "Epic",
+    "visualBrief": "Original Crimson Ronin glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_14",
+    "name": "Chrome Zero",
+    "slot": "FirstPersonArms",
+    "rarity": "Rare",
+    "visualBrief": "Original Chrome Zero glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_15",
+    "name": "Solar Flare",
+    "slot": "FirstPersonArms",
+    "rarity": "Rare",
+    "visualBrief": "Original Solar Flare glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_16",
+    "name": "Deep Sea",
+    "slot": "FirstPersonArms",
+    "rarity": "Legendary",
+    "visualBrief": "Original Deep Sea glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_17",
+    "name": "Hazmat-X",
+    "slot": "FirstPersonArms",
+    "rarity": "Rare",
+    "visualBrief": "Original Hazmat-X glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_18",
+    "name": "Stealth Mesh",
+    "slot": "FirstPersonArms",
+    "rarity": "Rare",
+    "visualBrief": "Original Stealth Mesh glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_19",
+    "name": "Glacier",
+    "slot": "FirstPersonArms",
+    "rarity": "Epic",
+    "visualBrief": "Original Glacier glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_20",
+    "name": "Sandstorm",
+    "slot": "FirstPersonArms",
+    "rarity": "Rare",
+    "visualBrief": "Original Sandstorm glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_21",
+    "name": "Digital Ghost",
+    "slot": "FirstPersonArms",
+    "rarity": "Legendary",
+    "visualBrief": "Original Digital Ghost glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_22",
+    "name": "Copperhead",
+    "slot": "FirstPersonArms",
+    "rarity": "Epic",
+    "visualBrief": "Original Copperhead glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_23",
+    "name": "Holo Shard",
+    "slot": "FirstPersonArms",
+    "rarity": "Rare",
+    "visualBrief": "Original Holo Shard glove finish; create a material instance from the project master material."
+  },
+  {
+    "id": "hands_24",
+    "name": "Nightfall",
+    "slot": "FirstPersonArms",
+    "rarity": "Rare",
+    "visualBrief": "Original Nightfall glove finish; create a material instance from the project master material."
+  }
+]
