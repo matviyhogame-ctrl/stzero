@@ -1,0 +1,37 @@
+name: Build ZERO POINT for Windows
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '**.gd'
+      - '**.tscn'
+      - '**.tres'
+      - 'project.godot'
+      - 'export_presets.cfg'
+      - '.github/workflows/windows-build.yml'
+
+jobs:
+  export-windows:
+    runs-on: ubuntu-latest
+    container:
+      image: barichello/godot-ci:4.4.1
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Import project resources
+        run: godot --headless --editor --path . --quit
+      - name: Export Windows release
+        run: |
+          mkdir -p build
+          godot --headless --path . --export-release "Windows Desktop" build/ZeroPoint.exe
+      - name: Upload Windows build
+        uses: actions/upload-artifact@v4
+        with:
+          name: ZERO-POINT-Windows
+          path: |
+            build/ZeroPoint.exe
+            build/ZeroPoint.pck
+          if-no-files-found: error
+          retention-days: 14
