@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Idle",
+    "kind": "Locomotion state",
+    "blendSeconds": 0.12
+  },
+  {
+    "name": "Walk",
+    "kind": "Locomotion state",
+    "blendSeconds": 0.12
+  },
+  {
+    "name": "Sprint",
+    "kind": "Locomotion state",
+    "blendSeconds": 0.12
+  },
+  {
+    "name": "Fire",
+    "kind": "Montage",
+    "blendSeconds": 0.12
+  },
+  {
+    "name": "Reload",
+    "kind": "Montage",
+    "blendSeconds": 0.12
+  },
+  {
+    "name": "Inspect",
+    "kind": "Montage",
+    "blendSeconds": 0.12
+  },
+  {
+    "name": "Equip",
+    "kind": "Montage",
+    "blendSeconds": 0.12
+  },
+  {
+    "name": "Unequip",
+    "kind": "Montage",
+    "blendSeconds": 0.12
+  },
+  {
+    "name": "Jump",
+    "kind": "Locomotion state",
+    "blendSeconds": 0.12
+  },
+  {
+    "name": "Land",
+    "kind": "Locomotion state",
+    "blendSeconds": 0.12
+  }
+]
