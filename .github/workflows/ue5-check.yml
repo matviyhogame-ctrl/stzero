@@ -1,0 +1,18 @@
+name: UE5 project structure check
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  validate:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate project files
+        shell: pwsh
+        run: |
+          if (!(Test-Path "ZeroPoint.uproject")) { throw "Missing project file" }
+          Get-Content "ZeroPoint.uproject" | ConvertFrom-Json | Out-Null
+          Get-Content "Content/Data/skins.json" | ConvertFrom-Json | Out-Null
+          Get-Content "Content/Data/animation_blueprint_plan.json" | ConvertFrom-Json | Out-Null
+          Write-Host "Project metadata and catalogs are valid. UE packaging requires an installed Unreal Engine."
